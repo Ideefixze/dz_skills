@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brutalism style reference</title>
+<style>
+  :root{--bg:#e7e5e4;--ink:#0a0a0a;--muted:#57534e;--link:#1d4ed8;--olive:#365314;--line:#0a0a0a}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Courier New",Courier,monospace}
+  .frame{max-width:1080px;margin:0 auto;border-left:2px solid var(--line);border-right:2px solid var(--line);min-height:100vh;padding:0 22px}
+  header{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:2px solid var(--line);font-size:12px;text-transform:uppercase}
+  header a{color:var(--ink);text-decoration:underline}
+  .status{background:var(--olive);color:var(--bg);padding:2px 8px}
+  main{padding:34px 0}
+  .meta{display:flex;flex-wrap:wrap;gap:22px;font-size:11px;color:var(--muted);text-transform:uppercase;margin-bottom:26px}
+  h1{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:clamp(56px,11vw,148px);line-height:.82;letter-spacing:-.07em;text-transform:uppercase;margin:0;max-width:10ch}
+  .rule{height:6px;background:var(--ink);margin:30px 0}
+  .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;border-bottom:2px solid var(--line);padding-bottom:28px}
+  .cols p{font-size:13px;line-height:1.7;margin:0;max-width:48ch}
+  .cols a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+  .box{border:2px solid var(--line);background:var(--bg);padding:14px;font-size:12px;line-height:1.6;align-self:start}
+  .box b{display:block;background:var(--ink);color:var(--bg);margin:-14px -14px 12px;padding:6px 14px;text-transform:uppercase;letter-spacing:.06em}
+  .ascii{font-size:13px;line-height:1.15;letter-spacing:.02em;margin:18px 0 0;white-space:pre;color:var(--ink);overflow:hidden}
+  .cta{display:inline-block;margin-top:18px;background:var(--ink);color:var(--bg);font-family:"Courier New",monospace;font-size:13px;text-decoration:none;padding:11px 16px;border:2px solid var(--ink)}
+  .cta:hover{background:var(--bg);color:var(--ink)}
+  .note{font-size:11px;text-transform:uppercase;color:var(--muted);padding:14px 0;border-top:2px solid var(--line)}
+  @media(max-width:700px){.cols{grid-template-columns:1fr}h1{font-size:56px}.ascii{font-size:9px}}
+</style>
+</head>
+<body>
+<div class="frame">
+  <header>
+    <span>[ RAW/01 · INDEPENDENT ARCHIVE ]</span>
+    <span class="status">STATUS: ONLINE</span>
+    <a href="#">INDEX</a>
+  </header>
+  <main>
+    <div class="meta"><span>DATE: 2026-02-14</span><span>TYPE: MANIFESTO</span><span>REF: 0049-B</span></div>
+    <h1>Structure<br>stays<br>visible.</h1>
+    <div class="rule"></div>
+    <div class="cols">
+      <div>
+        <p>This page uses body text, underlined links, borders and headings instead of cards and shadows. <a href="#">Read the full statement</a> or inspect the source code. Nothing is hidden.</p>
+        <a class="cta" href="#">Open the archive</a>
+      </div>
+      <div class="box">
+        <b>Contents</b>
+        001 / Typography is interface<br>
+        002 / Default browser styles<br>
+        003 / Links look like links<br>
+        004 / Borders mark sections<br>
+        005 / No images needed
+      </div>
+    </div>
+    <pre class="ascii" aria-hidden="true">+--------------------------------------+
+|  SYSTEM STATUS: UNPOLISHED / WORKING |
++--------------------------------------+</pre>
+  </main>
+  <footer class="note">Style reference · Brutalism</footer>
+</div>
+</body>
+</html>

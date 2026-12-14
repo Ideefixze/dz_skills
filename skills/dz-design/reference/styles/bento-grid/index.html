@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bento grid style reference</title>
+<style>
+  :root{--bg:#f4f4f5;--card:#fff;--ink:#18181b;--muted:#71717a;--line:#e4e4e7;--indigo:#6366f1;--lime:#bef264;--orange:#fb923c;--sky:#38bdf8;--pink:#f472b6}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:"Inter","Helvetica Neue",Arial,sans-serif}
+  body{display:grid;place-items:center;padding:26px}
+  .wrap{width:min(100%,1060px);padding:22px;background:var(--bg);border-radius:32px;border:1px solid var(--line)}
+  header{display:flex;justify-content:space-between;align-items:center;padding:0 4px 16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em}
+  .brand i{width:28px;height:28px;border-radius:9px;background:var(--ink);display:grid;place-items:center;color:var(--lime);font-style:normal;font-size:14px}
+  header nav{display:flex;gap:18px;font-size:12px;color:var(--muted)}
+  header nav a{color:inherit;text-decoration:none}
+  header nav a:hover{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto auto;gap:12px}
+  .tile{background:var(--card);border-radius:22px;padding:20px;border:1px solid var(--line);min-height:140px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+  .tile small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .hero{grid-column:span 2;grid-row:span 2;background:linear-gradient(145deg,#18181b,#2e2e38);color:#fff;border-color:transparent;padding:26px;justify-content:space-between}
+  .hero h1{font-size:clamp(34px,4.6vw,54px);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:14px 0 12px}
+  .hero p{font-size:14px;line-height:1.55;color:#c7c7d1;max-width:36ch;margin:0 0 22px}
+  .hero .pillrow{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-block;background:var(--lime);color:#171717;text-decoration:none;font-size:12px;font-weight:700;padding:11px 18px;border-radius:999px}
+  .btn:hover{background:#d9f99d}
+  .ghost{font-size:12px;color:#fff;text-decoration:none;padding:11px 6px;border-bottom:1px solid #52525b}
+  .stat b{font-size:44px;letter-spacing:-.05em;line-height:1;display:block;margin-bottom:4px;font-weight:600}
+  .stat span{font-size:12px;color:var(--muted)}
+  .lime{background:var(--lime)}.sky{background:var(--sky)}.orange{background:var(--orange)}.pink{background:var(--pink)}
+  .lime b,.sky b,.orange b,.pink b{color:#18181b}
+  .chart{display:flex;align-items:flex-end;gap:6px;height:60px;margin-top:10px}
+  .chart i{flex:1;border-radius:5px;background:var(--indigo);opacity:.85}
+  .chart i:nth-child(1){height:34%}.chart i:nth-child(2){height:58%}.chart i:nth-child(3){height:46%}.chart i:nth-child(4){height:84%}.chart i:nth-child(5){height:70%}
+  .list{display:flex;flex-direction:column;gap:8px;margin-top:10px;font-size:12px;color:#3f3f46}
+  .list span{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:7px}
+  .list span:first-child{border-top:0;padding-top:0}
+  .list em{color:var(--muted);font-style:normal}
+  .badge{display:inline-flex;align-items:center;gap:6px;width:max-content;font-size:11px;font-weight:600;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 10px}
+  .ivo{width:36px;height:36px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:16px}
+  @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-column:span 2;grid-row:span 1}header nav{display:none}}
+  @media(max-width:480px){.grid{grid-template-columns:1fr}.hero{grid-column:span 1}.tile{min-height:120px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="brand"><i>❖</i> Grid OS</span>
+    <nav><a href="#">Overview</a><a href="#">Calendar</a><a href="#">Notes</a><a href="#">Settings</a></nav>
+  </header>
+  <div class="grid">
+    <section class="tile hero">
+      <div>
+        <small style="color:#a1a1aa">Tuesday · 09:41</small>
+        <h1>Today's schedule and tasks in one grid.</h1>
+        <p>Each tile shows one item. Open a tile to see the full list or edit it.</p>
+      </div>
+      <div class="pillrow"><a class="btn" href="#">Open today</a><a class="ghost" href="#">Customize tiles</a></div>
+    </section>
+    <div class="tile lime stat"><div><small style="color:#3f3f46">Focus time</small><b>4h 20m</b><span>+38 min vs. yesterday</span></div></div>
+    <div class="tile sky stat"><div><small style="color:#0c4a6e">Tasks done</small><b>12 / 17</b><span>Five left for tomorrow</span></div></div>
+    <div class="tile">
+      <small>Focus by day</small>
+      <div class="chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="tile">
+      <div style="display:flex;justify-content:space-between;align-items:center"><small>Upcoming</small><span class="badge">3 today</span></div>
+      <div class="list">
+        <span>Design review <em>10:30</em></span>
+        <span>Lunch with Mia <em>12:30</em></span>
+        <span>Ship v2.0 <em>16:00</em></span>
+      </div>
+    </div>
+    <div class="tile orange">
+      <small style="color:#7c2d12">Team check-in</small>
+      <div style="display:flex;align-items:center;gap:12px"><span class="ivo" aria-hidden="true">★</span><div><b style="font-size:26px;letter-spacing:-.03em">92%</b><div style="font-size:12px;color:#7c2d12">Reported a good week</div></div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

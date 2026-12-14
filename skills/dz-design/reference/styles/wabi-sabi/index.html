@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wabi-sabi style reference</title>
+<style>
+  :root{--oat:#e9e2d0;--paper:#f3eee1;--ink:#2f2c28;--faded:#625b50;--moss:#7a7d5c;--clay:#b08968;--rust:#9c5a3c}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:var(--oat);color:var(--ink);font-family:"Cormorant Garamond","Palatino Linotype",Georgia,serif}
+  body{display:grid;place-items:center;padding:28px;position:relative;overflow-x:hidden;background:
+    radial-gradient(circle at 74% 16%,rgba(255,255,255,.35),transparent 38%),var(--oat)}
+  .grain{position:fixed;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(var(--ink) .8px,transparent 1px),radial-gradient(var(--ink) .8px,transparent 1px);background-size:7px 7px,11px 11px;background-position:0 0,4px 5px}
+  .page{width:min(100%,980px);position:relative;display:grid;grid-template-columns:1fr .85fr;gap:40px;align-items:center;padding:22px 0}
+  .kicker{font-family:"Courier New",monospace;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--faded);margin:0 0 22px;display:flex;align-items:center;gap:12px}
+  .kicker::before{content:"";width:28px;height:1px;background:var(--clay)}
+  h1{font-size:clamp(50px,8vw,92px);line-height:.94;font-weight:400;letter-spacing:-.03em;margin:0 0 20px;color:var(--ink)}
+  h1 em{font-style:italic;color:var(--moss);font-weight:300}
+  p{font-size:17px;line-height:1.75;color:var(--faded);max-width:38ch;margin:0 0 26px}
+  .btn{display:inline-block;font-family:"Courier New",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);padding:12px 20px;background:transparent}
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .mark{margin-top:30px;display:flex;align-items:center;gap:12px;font-family:"Courier New",monospace;font-size:10px;letter-spacing:.18em;color:var(--faded);text-transform:uppercase}
+  .seal{display:inline-grid;place-items:center;width:26px;height:26px;background:var(--rust);color:#f5e8d8;font-family:serif;font-size:11px;border-radius:3px;transform:rotate(-5deg)}
+  .art{position:relative;height:380px}
+  .enso{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%) rotate(-18deg);width:250px;height:250px;border-radius:50%;border:18px solid var(--ink);border-right-color:transparent;border-bottom-color:rgba(47,44,40,.35);filter:blur(.4px);opacity:.86}
+  .enso::after{content:"";position:absolute;inset:-18px;border-radius:50%;border:2px dashed rgba(47,44,40,.12)}
+  .branch{position:absolute;right:6%;bottom:2%;width:190px;height:190px}
+  .branch path{fill:none;stroke:var(--moss);stroke-width:2;stroke-linecap:round;opacity:.75}
+  .dot{position:absolute;left:14%;top:8%;width:10px;height:10px;border-radius:50%;background:var(--clay);opacity:.7}
+  .label{position:absolute;left:4%;bottom:10%;font-family:"Courier New",monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--faded);writing-mode:vertical-rl}
+  @media(max-width:780px){.page{grid-template-columns:1fr;gap:16px}.art{height:250px}.enso{width:180px;height:180px;border-width:12px}.branch{width:120px;height:120px;right:2%}h1{font-size:48px}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main class="page">
+  <section>
+    <p class="kicker">A calendar with less on screen</p>
+    <h1>Leave days <em>empty.</em></h1>
+    <p>This calendar shows one week at a time. Days have no hour grid, and empty days stay empty. You can add one short note to any day.</p>
+    <a class="btn" href="#">Begin with today</a>
+    <div class="mark"><span class="seal" aria-hidden="true">和</span> Kanso · since 2019</div>
+  </section>
+  <figure class="art" aria-label="Zen circle and branch illustration">
+    <span class="enso" aria-hidden="true"></span>
+    <svg class="branch" viewBox="0 0 190 190" aria-hidden="true">
+      <path d="M160 180 C140 130 120 100 86 70 C64 50 52 34 44 14"/>
+      <path d="M132 128 C108 122 84 126 62 114"/>
+      <path d="M112 98 C84 94 66 80 54 58"/>
+      <path d="M90 74 C94 52 108 38 126 28"/>
+      <path d="M62 114 C52 128 46 144 48 162"/>
+    </svg>
+    <span class="dot" aria-hidden="true"></span>
+    <span class="label" aria-hidden="true">wabi-sabi style reference</span>
+  </figure>
+</main>
+</body>
+</html>

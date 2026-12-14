@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editorial design style reference</title>
+<style>
+  :root{--paper:#f7f4ed;--ink:#141414;--muted:#645f57;--rule:#cfc8b9;--accent:#8a2f2f;--wash:#ece4d3}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+  .page{max-width:1140px;margin:0 auto;padding:26px 34px 20px}
+  .masthead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double var(--ink);padding-bottom:10px}
+  .brand{font-size:34px;font-weight:700;letter-spacing:-.04em}
+  .issue{font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .subhead{display:flex;justify-content:space-between;padding:8px 0 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  main{display:grid;grid-template-columns:2.1fr 1fr;gap:34px;padding:30px 0 18px;border-bottom:1px solid var(--rule)}
+  .kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+  h1{font-size:clamp(44px,6.4vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:400;margin:0 0 16px;max-width:15ch}
+  .deck{font-size:18px;line-height:1.5;color:var(--muted);font-style:italic;max-width:54ch;margin:0 0 16px}
+  .byline{display:flex;gap:14px;align-items:center;font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:20px}
+  .byline b{color:var(--ink);font-weight:700}
+  .body{display:grid;grid-template-columns:1fr 1fr;gap:24px;font-size:14px;line-height:1.72}
+  .body p{margin:0}
+  .body p:first-child::first-letter{float:left;font-size:58px;line-height:.78;padding:5px 8px 0 0;font-weight:700;color:var(--accent)}
+  .folio{display:flex;justify-content:space-between;align-items:center;padding-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .folio a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+  aside{border-left:1px solid var(--rule);padding-left:30px;display:flex;flex-direction:column;justify-content:space-between}
+  .quote{font-size:23px;line-height:1.3;font-style:italic;letter-spacing:-.01em;margin:0}
+  .quote::before{content:""";font-size:52px;line-height:.5;display:block;color:var(--accent);margin-bottom:10px;font-style:normal}
+  .quote-credit{font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+  .figure{background:
+    linear-gradient(135deg,transparent 49.6%,var(--ink) 49.6% 50.4%,transparent 50.4%),
+    radial-gradient(circle at 72% 34%,var(--accent) 0 13%,transparent 13.5%),
+    linear-gradient(180deg,var(--wash),#d8cdb8);
+    height:150px;border:1px solid var(--rule);margin-top:22px;position:relative}
+  .figure figcaption{position:absolute;bottom:8px;left:10px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  @media(max-width:800px){main{grid-template-columns:1fr}aside{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:22px}.body{grid-template-columns:1fr}.page{padding:20px}.brand{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead"><span class="brand">The Daily</span><span class="issue">Issue 42 · February 2026</span></header>
+  <div class="subhead"><span>Design &amp; ideas</span><span>Saturday edition</span><span>No. 42</span></div>
+  <main>
+    <article>
+      <p class="kicker">The craft report</p>
+      <h1>Why the grid still matters.</h1>
+      <p class="deck">A grid decides where each element goes. Good layouts make that decision before the content arrives.</p>
+      <div class="byline"><span>By <b>Elena Marsh</b></span><span>Photography by <b>Jonas Weber</b></span><span>6 min read</span></div>
+      <div class="body">
+        <p>A headline tells the reader where to start. Columns set the reading width, and margins separate the text from the edge of the page.</p>
+        <p>The best editorial layouts place each block where the reader expects it. A consistent column width and clear spacing make long text easier to follow.</p>
+      </div>
+    </article>
+    <aside>
+      <div>
+        <blockquote class="quote">Set the column width first. Every other layout decision follows it.</blockquote>
+        <p class="quote-credit">From the editor's desk</p>
+      </div>
+      <figure class="figure" aria-label="Abstract editorial illustration"><figcaption>Fig. 01. Composition study</figcaption></figure>
+    </aside>
+  </main>
+  <footer class="folio"><span>Style reference · Editorial design</span><span>Page 12</span><a href="#">Continue reading</a></footer>
+</div>
+</body>
+</html>

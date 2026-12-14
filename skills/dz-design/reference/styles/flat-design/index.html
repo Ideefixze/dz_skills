@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flat design style reference</title>
+<style>
+  :root{--bg:#f5f7fa;--ink:#2d3436;--muted:#636e72;--blue:#0984e3;--green:#00b894;--yellow:#fdcb6e;--red:#e17055;--purple:#6c5ce7}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  body{display:grid;place-items:center;padding:26px}
+  .page{width:min(100%,980px)}
+  nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+  .logo i{width:30px;height:30px;background:var(--blue);border-radius:8px;display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
+  .nav{display:flex;gap:24px;font-size:13px;color:var(--muted)}
+  .nav a{text-decoration:none;color:inherit}
+  .nav a:hover{color:var(--blue)}
+  .login{background:var(--ink);color:#fff;border:0;font:inherit;font-size:12px;font-weight:700;padding:10px 18px;border-radius:8px;cursor:pointer}
+  main{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+  .tag{display:inline-block;background:#dff5ef;color:#007a63;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+  h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-.035em;margin:0 0 16px}
+  p{font-size:16px;line-height:1.6;color:var(--muted);max-width:42ch;margin:0 0 26px}
+  .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-size:14px;font-weight:700;padding:14px 24px;border-radius:10px}
+  .btn:hover{background:#0873c8}
+  .link{font-size:14px;color:var(--blue);text-decoration:none;font-weight:700}
+  .link:hover{text-decoration:underline}
+  .panel{background:#fff;border-radius:20px;padding:20px;border:2px solid #e8edf2}
+  .panel h2{font-size:14px;margin:0 0 14px}
+  .cards{display:grid;gap:10px}
+  .card{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:#f7f9fc}
+  .card .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:17px;flex:none}
+  .card b{display:block;font-size:13px}
+  .card small{font-size:11px;color:var(--muted)}
+  .card .amt{margin-left:auto;font-weight:700;font-size:13px}
+  .c1 .ic{background:var(--green)}.c2 .ic{background:var(--yellow);color:#5c4300}.c3 .ic{background:var(--red)}
+  .stats{display:flex;gap:26px;margin-top:24px;padding-top:18px;border-top:2px solid #e8edf2;font-size:12px;color:var(--muted)}
+  .stats b{display:block;font-size:20px;color:var(--ink);letter-spacing:-.02em;margin-bottom:3px}
+  @media(max-width:760px){main{grid-template-columns:1fr}.nav{display:none}h1{font-size:42px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <nav>
+    <span class="logo"><i>▦</i>Pocket</span>
+    <div class="nav"><a href="#">Features</a><a href="#">Pricing</a><a href="#">Help</a></div>
+    <button class="login">Sign in</button>
+  </nav>
+  <main>
+    <section>
+      <span class="tag">Simple money tracking</span>
+      <h1>Track spending by category.</h1>
+      <p>Enter each purchase and split bills with friends. The monthly view shows amounts by category without extra charts.</p>
+      <div class="row"><a class="btn" href="#">Start free</a><a class="link" href="#">How it works</a></div>
+      <div class="stats">
+        <div><b>$1.2M</b>Tracked monthly</div>
+        <div><b>4.8 / 5</b>Average rating</div>
+        <div><b>38 sec</b>To first entry</div>
+      </div>
+    </section>
+    <aside class="panel">
+      <h2>This week</h2>
+      <div class="cards">
+        <div class="card c1"><span class="ic" aria-hidden="true">☕</span><div><b>Morning coffee</b><small>Monday · Café</small></div><span class="amt">−$4.50</span></div>
+        <div class="card c2"><span class="ic" aria-hidden="true">↺</span><div><b>Rent split</b><small>Wednesday · Shared</small></div><span class="amt">+$620</span></div>
+        <div class="card c3"><span class="ic" aria-hidden="true">♪</span><div><b>Concert ticket</b><small>Friday · Leisure</small></div><span class="amt">−$38</span></div>
+      </div>
+    </aside>
+  </main>
+</div>
+</body>
+</html>

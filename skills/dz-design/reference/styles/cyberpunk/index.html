@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyberpunk style reference</title>
+<style>
+  :root{--bg:#05060c;--panel:#0c0f1c;--ink:#d8f7ff;--muted:#6f8ca3;--yellow:#fcee0a;--cyan:#00f0ff;--magenta:#ff2a6d;--violet:#9d4edd}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:"IBM Plex Mono","Courier New",monospace}
+  body{background:
+    radial-gradient(circle at 82% 18%,rgba(255,42,109,.18),transparent 40%),
+    radial-gradient(circle at 12% 82%,rgba(0,240,255,.15),transparent 42%),
+    linear-gradient(rgba(0,240,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,240,255,.045) 1px,transparent 1px),var(--bg);
+    background-size:auto,auto,42px 42px,42px 42px,auto;display:grid;place-items:center;padding:24px;position:relative;overflow-x:hidden}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);opacity:.55}
+  .shell{width:min(100%,1000px);position:relative;z-index:1;border:1px solid rgba(0,240,255,.35);padding:5px;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);background:linear-gradient(135deg,rgba(0,240,255,.45),rgba(255,42,109,.35) 55%,rgba(252,238,10,.4))}
+  .inner{background:rgba(5,6,12,.93);clip-path:polygon(15px 0,100% 0,100% calc(100% - 15px),calc(100% - 15px) 100%,0 100%,0 15px);padding:22px 26px 24px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid rgba(0,240,255,.25);padding-bottom:14px}
+  .logo{color:var(--yellow);font-weight:700;letter-spacing:.2em;text-shadow:0 0 12px rgba(252,238,10,.5)}
+  .status{display:flex;gap:16px}
+  .status b{color:var(--cyan);font-weight:400}
+  .status i{display:inline-block;width:6px;height:6px;background:var(--magenta);border-radius:50%;box-shadow:0 0 8px var(--magenta);margin-right:5px}
+  main{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center;padding:30px 0 10px}
+  .kicker{font-size:11px;letter-spacing:.22em;color:var(--magenta);text-transform:uppercase;margin:0 0 14px}
+  h1{font-family:"Arial Black",Impact,sans-serif;font-size:clamp(46px,8vw,92px);line-height:.86;letter-spacing:-.04em;text-transform:uppercase;margin:0 0 18px;color:var(--ink);text-shadow:3px 0 0 rgba(255,42,109,.8),-3px 0 0 rgba(0,240,255,.8)}
+  h1 span{color:var(--yellow);display:block}
+  p{font-size:13px;line-height:1.75;color:#9dc2d4;margin:0 0 24px;max-width:46ch}
+  .actions{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--bg);background:var(--yellow);padding:12px 20px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);font-weight:700;box-shadow:0 0 22px rgba(252,238,10,.35)}
+  .btn:hover{background:var(--cyan);box-shadow:0 0 22px rgba(0,240,255,.5)}
+  .ghost{text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);padding:12px 16px;border:1px solid rgba(0,240,255,.45);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+  .ghost:hover{background:rgba(0,240,255,.1)}
+  .hud{background:rgba(12,15,28,.85);border:1px solid rgba(0,240,255,.3);clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);padding:18px}
+  .hud .h{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+  .hud .h b{color:var(--cyan);font-weight:400}
+  .big{font-family:"Arial Black",sans-serif;font-size:58px;line-height:.85;letter-spacing:-.05em;color:var(--cyan);text-shadow:0 0 24px rgba(0,240,255,.35)}
+  .big small{font-family:"Courier New",monospace;font-size:11px;letter-spacing:.14em;color:var(--muted);display:block;margin-top:10px;text-shadow:none}
+  .bars{display:flex;gap:6px;align-items:flex-end;height:86px;margin:18px 0 12px;border-bottom:1px solid rgba(0,240,255,.2);padding-bottom:2px}
+  .bars i{flex:1;background:linear-gradient(180deg,var(--magenta),var(--violet));opacity:.82}
+  .bars i:nth-child(1){height:30%}.bars i:nth-child(2){height:55%}.bars i:nth-child(3){height:42%}.bars i:nth-child(4){height:88%}.bars i:nth-child(5){height:64%}.bars i:nth-child(6){height:96%}.bars i:nth-child(7){height:50%}.bars i:nth-child(8){height:72%}
+  .readout{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+  .readout b{color:var(--yellow);font-weight:400}
+  footer{display:flex;justify-content:space-between;border-top:1px solid rgba(0,240,255,.22);padding-top:12px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  footer b{color:var(--magenta);font-weight:400}
+  @media(max-width:780px){main{grid-template-columns:1fr}.status{display:none}h1{font-size:46px}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="inner">
+    <header>
+      <span class="logo">NEON//DIVE</span>
+      <div class="status"><span><i></i>UPLINK STABLE</span><span>NODE <b>07-A</b></span><span>02:47:19</span></div>
+    </header>
+    <main>
+      <section>
+        <p class="kicker">// unauthorized access granted</p>
+        <h1>Run the <span>night city job.</span></h1>
+        <p>Your crew has a job in the lower city. Bring a deck. Don't share your logs with the corp.</p>
+        <div class="actions"><a class="btn" href="#">Initialize run</a><a class="ghost" href="#">Read manifest</a></div>
+      </section>
+      <aside class="hud" aria-label="System telemetry">
+        <div class="h"><span>SYSTEM TELEMETRY</span><b>LIVE</b></div>
+        <div class="big">98.2<small>SYNC INTEGRITY // PERCENT</small></div>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="readout"><span>ICE <b>LOW</b></span><span>CREDITS <b>1,240</b></span><span>HEAT <b>42%</b></span></div>
+      </aside>
+    </main>
+    <footer><span>STYLE REF // CYBERPUNK</span><span>SIGNAL: <b>ENCRYPTED</b></span></footer>
+  </div>
+</div>
+</body>
+</html>

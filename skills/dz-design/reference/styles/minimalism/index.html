@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minimalism style reference</title>
+<style>
+  :root{--bg:#fafaf9;--ink:#171717;--muted:#78716c;--line:#e7e5e4;--accent:#b91c1c}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 32px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+  .mark{font-weight:600;letter-spacing:.02em}
+  nav{display:flex;gap:28px;font-size:13px;color:var(--muted)}
+  nav a{text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  main{min-height:calc(100vh - 220px);display:grid;align-content:center;padding:72px 0}
+  .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  h1{font-size:clamp(48px,8vw,96px);font-weight:500;line-height:1.02;letter-spacing:-.045em;margin:24px 0 28px;max-width:9ch}
+  .lead{font-size:17px;line-height:1.65;color:var(--muted);max-width:44ch;margin:0 0 36px}
+  .cta{display:flex;align-items:center;gap:20px}
+  .btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-size:14px;padding:15px 26px;border-radius:2px}
+  .btn:hover{background:#333}
+  .link{font-size:14px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+  .stats{display:flex;gap:56px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .stats strong{display:block;font-size:26px;font-weight:500;color:var(--ink);letter-spacing:-.02em;margin-bottom:4px}
+  .note{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#a8a29e}
+  @media(max-width:640px){.wrap{padding:0 20px}nav{display:none}.stats{gap:28px;margin-top:52px}.stats strong{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">Mono.</div>
+    <nav aria-label="Primary">
+      <a href="#">Work</a><a href="#">Studio</a><a href="#">Journal</a><a href="#">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <p class="eyebrow">Independent design practice</p>
+    <h1>Remove what isn't needed.</h1>
+    <p class="lead">We design brand identities and interfaces. Every project starts by removing elements until the main action is clear.</p>
+    <div class="cta">
+      <a class="btn" href="#">Start a project</a>
+      <a class="link" href="#">See selected work</a>
+    </div>
+    <div class="stats">
+      <div><strong>24</strong>Years practicing</div>
+      <div><strong>61</strong>Products shipped</div>
+      <div><strong>09</strong>Open slots in 2026</div>
+    </div>
+  </main>
+  <footer class="note">Style reference · Minimalism</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Material design style reference</title>
+<style>
+  :root{--surface:#fef7ff;--surface2:#f3edf7;--surface3:#eaddff;--primary:#6750a4;--primary-ink:#fff;--secondary-container:#e8def8;--ink:#1d1b20;--muted:#625b71;--outline:#79747e;--error:#b3261e}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:#ece6f0;color:var(--ink);font-family:Roboto,"Segoe UI",Arial,sans-serif}
+  body{display:grid;place-items:center;padding:26px}
+  .app{width:min(100%,940px);background:var(--surface);border-radius:28px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.3),0 2px 6px 2px rgba(0,0,0,.12)}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:var(--surface2)}
+  .left{display:flex;align-items:center;gap:14px}
+  .icon{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:transparent;border:0;font-size:18px;color:var(--ink);cursor:pointer}
+  .icon:hover{background:rgba(29,27,32,.08)}
+  .title{font-size:20px;font-weight:500;letter-spacing:.01em}
+  .avatar{width:36px;height:36px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:500}
+  .content{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;padding:26px 22px 86px;position:relative}
+  .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);font-weight:700;margin-bottom:12px}
+  h1{font-size:clamp(32px,4.4vw,44px);line-height:1.12;font-weight:400;letter-spacing:-.01em;margin:0 0 12px}
+  p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 20px;max-width:44ch}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .chip{font-size:12px;font-weight:500;padding:6px 14px;border-radius:8px;background:var(--secondary-container);color:#21005d;border:1px solid transparent}
+  .chip.active{background:var(--primary);color:#fff}
+  .btns{display:flex;gap:10px;align-items:center}
+  .filled{border:0;font:inherit;font-size:14px;font-weight:500;color:#fff;background:var(--primary);padding:12px 24px;border-radius:20px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.3)}
+  .filled:hover{box-shadow:0 2px 4px rgba(0,0,0,.25);filter:brightness(1.05)}
+  .textbtn{border:0;background:transparent;font:inherit;font-size:14px;font-weight:500;color:var(--primary);padding:12px 14px;border-radius:20px;cursor:pointer}
+  .textbtn:hover{background:rgba(103,80,164,.08)}
+  .card{background:var(--surface2);border-radius:16px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+  .card h2{font-size:14px;font-weight:500;margin:0 0 6px}
+  .card small{font-size:12px;color:var(--muted)}
+  .list{display:flex;flex-direction:column;gap:4px;margin-top:12px}
+  .item{display:flex;align-items:center;gap:12px;background:var(--surface);border-radius:12px;padding:10px 12px}
+  .item .check{width:22px;height:22px;border-radius:50%;border:2px solid var(--outline);flex:none}
+  .item.done .check{background:var(--primary);border-color:var(--primary);color:#fff;font-size:12px;display:grid;place-items:center}
+  .item b{font-size:13px;font-weight:500;display:block}
+  .item small{display:block;font-size:11px;color:var(--muted)}
+  .item .due{margin-left:auto;font-size:11px;color:var(--error);font-weight:500}
+  .fab{position:absolute;right:26px;bottom:22px;border:0;background:var(--primary-ink);color:#fff;border-radius:16px;background:var(--primary);padding:16px 22px;font:inherit;font-size:14px;font-weight:500;box-shadow:0 3px 5px rgba(0,0,0,.2),0 6px 10px rgba(0,0,0,.14);cursor:pointer}
+  .fab:hover{box-shadow:0 4px 8px rgba(0,0,0,.2),0 8px 14px rgba(0,0,0,.16);filter:brightness(1.04)}
+  @media(max-width:760px){.content{grid-template-columns:1fr}.fab{right:18px;bottom:16px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="left"><button class="icon" aria-label="Menu">☰</button><span class="title">Tasks</span></div>
+    <div class="left"><button class="icon" aria-label="Search">⌕</button><span class="avatar">DZ</span></div>
+  </header>
+  <div class="content">
+    <section>
+      <div class="eyebrow">Today · Tuesday</div>
+      <h1>Good morning, Dominik.</h1>
+      <p>Two tasks are left today. Tap a circle to mark a task complete.</p>
+      <div class="chips"><span class="chip active">Today</span><span class="chip">Upcoming</span><span class="chip">All tasks</span></div>
+      <div class="btns"><button class="filled">Add a task</button><button class="textbtn">Reschedule</button></div>
+    </section>
+    <aside class="card">
+      <h2>Your day</h2>
+      <small>1 of 3 completed</small>
+      <div class="list">
+        <div class="item done"><span class="check">✓</span><div><b>Review grid tokens</b><small>Design · 30 min</small></div></div>
+        <div class="item"><span class="check"></span><div><b>Send prototype link</b><small>Client · 10 min</small></div><span class="due">4:00 PM</span></div>
+        <div class="item"><span class="check"></span><div><b>Book flights</b><small>Personal · 15 min</small></div><span class="due">Today</span></div>
+      </div>
+    </aside>
+    <button class="fab">+ New task</button>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skeuomorphism style reference</title>
+<style>
+  :root{--leather:#6b3f23;--leather-dark:#3f2414;--paper:#f4e3c1;--ink:#2b1d14;--brass:#c9a15a;--green:#355c3a;--red:#a83232}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:#2b2119}
+  body{background:
+    repeating-linear-gradient(95deg,rgba(255,255,255,.025) 0 2px,transparent 2px 5px),
+    repeating-linear-gradient(5deg,rgba(0,0,0,.14) 0 3px,transparent 3px 7px),
+    radial-gradient(circle at 50% 35%,#4a3626,#21170f 80%);
+    display:grid;place-items:center;padding:36px 20px}
+  .desk{width:min(100%,900px);position:relative}
+  .notebook{background:
+    repeating-linear-gradient(92deg,rgba(0,0,0,.16) 0 2px,transparent 2px 6px),
+    linear-gradient(135deg,#7b4a2b,#5a341c 55%,#45270f);
+    border-radius:14px 20px 20px 14px;padding:22px 26px 26px 54px;position:relative;
+    box-shadow:0 28px 50px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.18),inset -2px 0 0 rgba(0,0,0,.25)}
+  .notebook::before{content:"";position:absolute;left:20px;top:20px;bottom:20px;width:2px;border-left:2px dashed rgba(201,161,90,.55)}
+  .stitch{position:absolute;inset:10px;border:2px dashed rgba(255,225,180,.35);border-radius:10px 16px 16px 10px;pointer-events:none}
+  .label{background:linear-gradient(180deg,#f7e7c8,#e6cfa4);border:1px solid #b99b6a;border-radius:5px;padding:9px 18px;font-family:"Courier New",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 2px 4px rgba(0,0,0,.35),inset 0 1px 0 #fff8e6;width:max-content}
+  .paper{background:
+    repeating-linear-gradient(0deg,transparent 0 27px,rgba(90,120,160,.18) 27px 28px),
+    linear-gradient(180deg,#fbf1d8,#f1dfb8);
+    margin-top:16px;border-radius:3px;padding:28px 30px 26px;border:1px solid #c9ad7c;
+    box-shadow:inset 0 0 32px rgba(120,80,30,.22),0 10px 18px rgba(0,0,0,.4);position:relative}
+  .paper::before{content:"";position:absolute;left:18px;top:0;bottom:0;width:1px;background:rgba(168,50,50,.35)}
+  h1{font-size:clamp(34px,5vw,52px);margin:0 0 10px;letter-spacing:-.02em;text-shadow:0 1px 0 #fff6dd}
+  .stamp{position:absolute;right:26px;top:22px;border:2px solid rgba(168,50,50,.65);color:rgba(168,50,50,.75);font-family:"Courier New",monospace;font-size:10px;font-weight:700;letter-spacing:.14em;padding:5px 9px;transform:rotate(6deg);border-radius:3px}
+  .lead{font-size:15px;line-height:28px;margin:0 0 14px;max-width:52ch}
+  .row{display:flex;gap:14px;align-items:center;margin-top:22px;flex-wrap:wrap}
+  .btn{font-family:Georgia,serif;font-size:14px;color:#f8ecd0;cursor:pointer;text-decoration:none;padding:12px 22px;border-radius:8px;background:linear-gradient(180deg,#4f7a52,#2d4d30 55%,#243f27);border:1px solid #1c321e;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -3px 6px rgba(0,0,0,.35),0 4px 8px rgba(0,0,0,.45);text-shadow:0 1px 1px rgba(0,0,0,.5);position:relative}
+  .btn::after{content:"";position:absolute;left:6px;right:6px;top:3px;height:38%;border-radius:6px;background:linear-gradient(180deg,rgba(255,255,255,.28),transparent);pointer-events:none}
+  .btn:active{transform:translateY(2px);box-shadow:inset 0 2px 5px rgba(0,0,0,.5)}
+  .brass-toggle{display:inline-flex;align-items:center;gap:10px;font-family:"Courier New",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+  .switch{width:58px;height:30px;border-radius:999px;background:linear-gradient(180deg,#3c2a1c,#6b4a2e);box-shadow:inset 0 2px 5px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.25);position:relative;cursor:pointer}
+  .switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9ad,#c9a15a 55%,#8a642c);box-shadow:0 3px 5px rgba(0,0,0,.55),inset 0 1px 2px rgba(255,255,255,.65)}
+  .meta{margin-top:20px;display:flex;justify-content:space-between;font-family:"Courier New",monospace;font-size:10px;color:#6d5637;letter-spacing:.08em}
+  .ribbon{position:absolute;left:44px;top:-10px;width:26px;height:70px;background:linear-gradient(90deg,#8f2020,#c23a3a 50%,#7c1a1a);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);box-shadow:0 4px 6px rgba(0,0,0,.35);z-index:2}
+  @media(max-width:640px){.notebook{padding:18px 16px 20px 36px}.ribbon{left:26px}h1{font-size:32px}.stamp{position:static;display:inline-block;margin-bottom:10px;transform:none}.meta{flex-direction:column;gap:4px}}
+</style>
+</head>
+<body>
+<main class="desk">
+  <article class="notebook">
+    <span class="ribbon" aria-hidden="true"></span>
+    <span class="stitch" aria-hidden="true"></span>
+    <span class="label">Field Notes · No. 07</span>
+    <div class="paper">
+      <span class="stamp">EST. 1892</span>
+      <h1>Notes from the field.</h1>
+      <p class="lead">This notebook has 96 ruled pages, a sewn spine and a leather cover. The paper is 100 gsm and takes fountain pen ink without bleed-through.</p>
+      <div class="row">
+        <a class="btn" href="#">Open today's page</a>
+        <span class="brass-toggle"><span class="switch" role="switch" aria-checked="false" aria-label="Sync notebook"></span> Sync notebook</span>
+      </div>
+      <div class="meta"><span>PAPER: 100 GSM</span><span>BINDING: LINEN THREAD</span><span>PAGE 043</span></div>
+    </div>
+  </article>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glassmorphism style reference</title>
+<style>
+  :root{--white:#fff;--glass:rgba(255,255,255,.14);--stroke:rgba(255,255,255,.38);--ink:#fff;--muted:rgba(255,255,255,.72)}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;font-family:"Inter","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#1b1b4b}
+  body{background:
+    radial-gradient(620px 520px at 12% 18%,#ff5fa2 0%,transparent 62%),
+    radial-gradient(680px 560px at 88% 12%,#22d3ee 0%,transparent 60%),
+    radial-gradient(720px 620px at 55% 95%,#7c3aed 0%,transparent 64%),
+    linear-gradient(135deg,#241b63,#0f172a);display:grid;place-items:center;padding:28px;overflow-x:hidden}
+  .orb{position:fixed;border-radius:50%;filter:blur(6px);opacity:.45;pointer-events:none}
+  .orb.one{width:180px;height:180px;background:#f0abfc;left:8%;bottom:14%}
+  .orb.two{width:110px;height:110px;background:#67e8f9;right:12%;top:18%}
+  .shell{width:min(100%,980px);border:1px solid var(--stroke);background:var(--glass);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25);padding:26px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.16)}
+  .logo{font-weight:700;letter-spacing:-.02em}
+  .navlinks{display:flex;gap:22px;font-size:13px;color:var(--muted)}
+  .navlinks a{color:inherit;text-decoration:none}
+  .navlinks a:hover{color:#fff}
+  .pill{border:1px solid var(--stroke);border-radius:999px;padding:8px 16px;font-size:12px;background:rgba(255,255,255,.1);text-decoration:none;color:#fff}
+  main{display:grid;grid-template-columns:1.3fr .9fr;gap:28px;align-items:center;padding:34px 6px 18px}
+  .eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  h1{font-size:clamp(44px,6vw,74px);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:0 0 18px}
+  p.lead{font-size:15px;line-height:1.65;color:var(--muted);max-width:42ch;margin:0 0 26px}
+  .actions{display:flex;gap:12px;align-items:center}
+  .btn{background:#fff;color:#1e1b4b;text-decoration:none;font-size:13px;font-weight:600;padding:13px 22px;border-radius:999px;box-shadow:0 8px 30px rgba(255,255,255,.25)}
+  .btn:hover{background:#f5f3ff}
+  .ghost{font-size:13px;color:var(--muted);text-decoration:none;padding:13px 6px}
+  .card{border:1px solid var(--stroke);background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:24px;padding:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+  .card .top{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:18px}
+  .metric{font-size:46px;letter-spacing:-.04em;font-weight:600;line-height:1;margin-bottom:6px}
+  .bars{display:flex;align-items:flex-end;gap:8px;height:84px;margin-top:22px}
+  .bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.22))}
+  .bars i:nth-child(1){height:35%}.bars i:nth-child(2){height:58%}.bars i:nth-child(3){height:44%}.bars i:nth-child(4){height:82%}.bars i:nth-child(5){height:67%}.bars i:nth-child(6){height:92%}
+  footer{display:flex;gap:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);font-size:12px;color:var(--muted)}
+  footer b{color:#fff;font-weight:600}
+  @media(max-width:760px){main{grid-template-columns:1fr}.navlinks{display:none}.shell{padding:18px;border-radius:24px}footer{gap:16px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="orb one"></div><div class="orb two"></div>
+<div class="shell">
+  <nav>
+    <span class="logo">AURA</span>
+    <div class="navlinks"><a href="#">Product</a><a href="#">Signals</a><a href="#">Pricing</a></div>
+    <a class="pill" href="#">Open app</a>
+  </nav>
+  <main>
+    <section>
+      <p class="eyebrow">Product analytics</p>
+      <h1>Weekly product metrics in one panel.</h1>
+      <p class="lead">Aura collects events from your app and shows weekly active users, conversion and retention in one view. Open any number to see the events behind it.</p>
+      <div class="actions"><a class="btn" href="#">Start free</a><a class="ghost" href="#">Watch the tour</a></div>
+    </section>
+    <aside class="card">
+      <div class="top"><span>Weekly active</span><span>+18.4%</span></div>
+      <div class="metric">84,210</div>
+      <div style="font-size:12px;color:var(--muted)">vs. 71,120 last week</div>
+      <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </aside>
+  </main>
+  <footer>
+    <span><b>2.4s</b> median load</span>
+    <span><b>99.99%</b> uptime</span>
+    <span><b>38</b> integrations</span>
+  </footer>
+</div>
+</body>
+</html>

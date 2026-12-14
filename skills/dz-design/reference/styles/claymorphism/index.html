@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claymorphism style reference</title>
+<style>
+  :root{--bg:#f3ecff;--ink:#2e1e5c;--muted:#7c6ba3;--purple:#a78bfa;--purple-deep:#7c5cff;--pink:#ffa8d8;--mint:#8be8c3;--yellow:#ffe08a;--white:#fff}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:
+    radial-gradient(circle at 12% 16%,#ffe3f3 0 18%,transparent 44%),
+    radial-gradient(circle at 88% 82%,#dff7ff 0 18%,transparent 42%),var(--bg);
+    color:var(--ink);font-family:"Nunito","Trebuchet MS","Segoe UI",sans-serif}
+  body{display:grid;place-items:center;padding:28px;overflow-x:hidden}
+  .stage{width:min(100%,980px);position:relative;padding:10px}
+  nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:-.02em}
+  .logo i{width:38px;height:38px;border-radius:14px;background:var(--purple);box-shadow:inset 4px 4px 8px rgba(255,255,255,.6),inset -4px -4px 8px rgba(91,33,182,.25),0 12px 18px rgba(124,92,255,.28);display:inline-block;transform:rotate(-8deg)}
+  .navpill{background:#fff;border-radius:999px;padding:10px 20px;font-size:13px;font-weight:700;color:var(--purple-deep);text-decoration:none;box-shadow:0 10px 18px rgba(124,92,255,.16),inset 0 -3px 6px rgba(124,92,255,.12)}
+  main{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+  .tag{display:inline-block;background:var(--yellow);border-radius:999px;padding:7px 15px;font-size:12px;font-weight:800;letter-spacing:.02em;box-shadow:inset 0 3px 5px rgba(255,255,255,.6),inset 0 -3px 5px rgba(180,120,10,.18);margin-bottom:16px;transform:rotate(-2deg)}
+  h1{font-size:clamp(42px,6vw,68px);line-height:1.02;letter-spacing:-.03em;font-weight:900;margin:0 0 14px}
+  p{font-size:16px;line-height:1.6;color:var(--muted);font-weight:600;max-width:40ch;margin:0 0 24px}
+  .btn{display:inline-block;background:var(--purple-deep);color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:16px 26px;border-radius:22px;box-shadow:inset 4px 4px 8px rgba(255,255,255,.35),inset -5px -5px 10px rgba(55,20,140,.3),0 16px 26px rgba(124,92,255,.35);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px) scale(1.02)}
+  .btn:active{transform:translateY(1px);box-shadow:inset 5px 5px 10px rgba(55,20,140,.35),inset -3px -3px 6px rgba(255,255,255,.25)}
+  .blob{position:relative;background:linear-gradient(145deg,#f6e9ff,#d9c7ff);border-radius:42px;padding:24px;box-shadow:18px 18px 34px rgba(124,92,255,.2),-12px -12px 26px #fff,inset 5px 5px 10px rgba(255,255,255,.7),inset -6px -6px 12px rgba(124,92,255,.16)}
+  .blob h2{font-size:15px;margin:0 0 14px;font-weight:900}
+  .chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .chip{border-radius:22px;padding:14px;font-size:12px;font-weight:800;box-shadow:inset 3px 3px 7px rgba(255,255,255,.6),inset -3px -3px 7px rgba(90,50,160,.16),0 8px 14px rgba(124,92,255,.14)}
+  .chip b{display:block;font-size:24px;letter-spacing:-.03em;margin-bottom:2px}
+  .chip.p{background:var(--pink)}.chip.m{background:var(--mint)}.chip.y{background:var(--yellow)}.chip.v{background:#c7b3ff}
+  .float{position:absolute;border-radius:50%;box-shadow:inset 4px 4px 8px rgba(255,255,255,.7),0 12px 18px rgba(124,92,255,.22)}
+  .f1{width:64px;height:64px;background:var(--mint);right:-22px;top:36%;transform:rotate(12deg)}
+  .f2{width:42px;height:42px;background:var(--yellow);right:22%;bottom:-22px}
+  @media(max-width:760px){main{grid-template-columns:1fr}.navpill{display:none}.float{display:none}.stage{padding:0}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <nav>
+    <span class="logo"><i aria-hidden="true"></i>Bubble</span>
+    <a class="navpill" href="#">Try a lesson</a>
+  </nav>
+  <main>
+    <section>
+      <span class="tag">For ages 6 to 9</span>
+      <h1>Lessons you can poke and squeeze.</h1>
+      <p>Bubble teaches reading, math and nature with large buttons, drag-and-drop games and soft cards.</p>
+      <a class="btn" href="#">Start exploring</a>
+    </section>
+    <aside class="blob">
+      <h2>Your progress today</h2>
+      <div class="chips">
+        <div class="chip p"><b>12</b>Words read</div>
+        <div class="chip m"><b>3</b>Lessons done</div>
+        <div class="chip y"><b>8</b>Stars earned</div>
+        <div class="chip v"><b>4</b>Day streak</div>
+      </div>
+    </aside>
+  </main>
+  <span class="float f1" aria-hidden="true"></span><span class="float f2" aria-hidden="true"></span>
+</div>
+</body>
+</html>

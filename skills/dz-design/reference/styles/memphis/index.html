@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memphis style reference</title>
+<style>
+  :root{--cream:#fff8e7;--ink:#141414;--coral:#ff6b6b;--teal:#4ecdc4;--yellow:#ffe66d;--purple:#9b5de5;--blue:#4d96ff}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100vh;background:var(--cream);color:var(--ink);font-family:"Trebuchet MS","Arial Rounded MT Bold",Verdana,sans-serif;overflow-x:hidden}
+  body{background:
+    radial-gradient(#141414 1.2px,transparent 1.3px) 0 0/26px 26px,
+    linear-gradient(135deg,#fff9ea,#fff3d6);display:grid;place-items:center;padding:24px}
+  .stage{width:min(100%,1000px);position:relative;padding:26px 20px}
+  nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+  .logo{font-family:"Arial Black",Impact,sans-serif;font-size:22px;letter-spacing:-.04em;background:var(--ink);color:var(--yellow);padding:5px 13px;border-radius:12px;transform:rotate(-4deg);display:inline-block}
+  .nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.06em;border-bottom:3px solid var(--coral);margin-left:18px;padding-bottom:2px}
+  .nav a:nth-child(2){border-color:var(--teal)}.nav a:nth-child(3){border-color:var(--purple)}
+  main{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:center}
+  .kicker{display:inline-block;background:var(--teal);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink);margin-bottom:14px}
+  h1{font-family:"Arial Black",Impact,sans-serif;font-size:clamp(52px,9vw,108px);line-height:.86;letter-spacing:-.045em;text-transform:uppercase;margin:0 0 14px;text-shadow:5px 5px 0 var(--yellow),8px 8px 0 var(--coral)}
+  h1 span{color:var(--purple)}
+  p{font-size:15px;line-height:1.55;max-width:42ch;margin:0 0 22px;font-weight:600;color:#2d2d2d}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-block;background:var(--coral);color:var(--ink);text-decoration:none;font-family:"Arial Black",sans-serif;font-size:13px;text-transform:uppercase;padding:14px 24px;border:2.5px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);transform:rotate(-1deg)}
+  .btn:hover{background:var(--yellow);transform:rotate(0deg) translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+  .btn.alt{background:var(--teal);border-radius:999px;transform:rotate(1deg)}
+  .card{position:relative;background:#fff;border:2.5px solid var(--ink);border-radius:26px;padding:20px;box-shadow:7px 7px 0 var(--ink);transform:rotate(2deg)}
+  .squiggle{width:100%;height:34px;display:block;margin-bottom:10px}
+  .card h2{font-family:"Arial Black",sans-serif;font-size:20px;letter-spacing:-.02em;margin:0 0 4px}
+  .card small{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#666}
+  .times{display:flex;flex-direction:column;gap:8px;margin-top:14px;font-size:12px;font-weight:700}
+  .times div{display:flex;justify-content:space-between;border-top:2px dotted var(--ink);padding-top:7px}
+  .deco{position:absolute;pointer-events:none}
+  .zig{right:2%;top:12%;width:110px;height:26px;background:linear-gradient(135deg,var(--yellow) 25%,transparent 25%) -20px 0/40px 40px,linear-gradient(225deg,var(--yellow) 25%,transparent 25%) -20px 0/40px 40px,linear-gradient(45deg,transparent 75%,var(--coral) 75%) -20px 0/40px 40px,linear-gradient(315deg,transparent 75%,var(--coral) 75%) -20px 0/40px 40px;transform:rotate(12deg)}
+  .tri{left:3%;bottom:8%;width:0;height:0;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:58px solid var(--teal);transform:rotate(-18deg);filter:drop-shadow(3px 3px 0 var(--ink))}
+  .dots{right:10%;bottom:6%;width:74px;height:74px;border-radius:50%;background:radial-gradient(var(--purple) 45%,transparent 47%) 0 0/18px 18px;transform:rotate(8deg)}
+  @media(max-width:780px){main{grid-template-columns:1fr}.nav{display:none}.deco{display:none}h1{font-size:52px}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <span class="deco zig" aria-hidden="true"></span><span class="deco tri" aria-hidden="true"></span><span class="deco dots" aria-hidden="true"></span>
+  <nav>
+    <span class="logo">PLAY!</span>
+    <div class="nav"><a href="#">Lineup</a><a href="#">Tickets</a><a href="#">Map</a></div>
+  </nav>
+  <main>
+    <section>
+      <span class="kicker">June 14 to 16 · Riverside Park</span>
+      <h1>Live bands,<br><span>all weekend.</span></h1>
+      <p>Three days of live bands, a zine fair and food stalls in Riverside Park. All ages are welcome.</p>
+      <div class="row"><a class="btn" href="#">Get tickets</a><a class="btn alt" href="#">See lineup</a></div>
+    </section>
+    <aside class="card">
+      <svg class="squiggle" viewBox="0 0 240 34" preserveAspectRatio="none" aria-hidden="true"><path d="M2 17 Q 17 2 32 17 T 62 17 T 92 17 T 122 17 T 152 17 T 182 17 T 212 17 T 238 17" fill="none" stroke="#9b5de5" stroke-width="6" stroke-linecap="round"/></svg>
+      <h2>Saturday Main Stage</h2>
+      <small>Doors 14:00 · All ages</small>
+      <div class="times">
+        <div><span>15:00</span><span>THE PENCILS</span></div>
+        <div><span>17:30</span><span>MOTOR POOL</span></div>
+        <div><span>20:00</span><span>FUZZ CLUB</span></div>
+        <div><span>22:15</span><span>KITE WIRE</span></div>
+      </div>
+    </aside>
+  </main>
+</div>
+</body>
+</html>
